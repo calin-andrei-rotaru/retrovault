@@ -127,4 +127,4 @@ The LAN Party Matcher compares your collection against another public RetroVault
 | **Public profile cannot be opened** | Enable RetroVault profile sharing. A private profile intentionally has no public page or badge. |
 | **Steam Play link does nothing** | Install/open the Steam client and allow the browser's Steam protocol handoff. Console/manual games have no Steam launch link. |
 
-Still stuck? [Report a bug](https://github.com/smasher421/retrovault/issues/new/choose) with the page, game/platform, steps, and error message. Do not include API keys, session cookies, passwords, or GOG sign-in URLs.
+Still stuck? [Report a bug](https://github.com/calin-andrei-rotaru/retrovault/issues/new/choose) with the page, game/platform, steps, and error message. Do not include API keys, session cookies, passwords, or GOG sign-in URLs.

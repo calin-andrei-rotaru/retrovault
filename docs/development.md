@@ -53,7 +53,7 @@ GameDB publishes lightweight name-search buckets and per-game JSON records; Retr
 1. Clone the repository, enter the project directory, and install dependencies:
 
    ```sh
-   git clone https://github.com/smasher421/retrovault.git
+   git clone https://github.com/calin-andrei-rotaru/retrovault.git
    cd retrovault
    npm ci
    ```

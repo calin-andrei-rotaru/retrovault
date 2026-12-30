@@ -21,7 +21,7 @@
   <a href="https://retrovault-eta.vercel.app"><strong>Open RetroVault</strong></a> ·
   <a href="docs/user-guide.md">Player guide</a> ·
   <a href="docs/development.md">Run it yourself</a> ·
-  <a href="https://github.com/smasher421/retrovault/issues/new/choose">Bugs & ideas</a>
+  <a href="https://github.com/calin-andrei-rotaru/retrovault/issues/new/choose">Bugs & ideas</a>
 </p>
 
 ![RetroVault Home dashboard in the classic olive theme, with collection statistics and launcher shortcuts](docs/images/home.jpg)
@@ -99,7 +99,7 @@ See the [player guide](docs/user-guide.md) for GOG linking, achievements, review
 **React 19 · Vite 8 · Express 5 · Node.js 24 · Supabase Postgres · Vercel**
 
 ```sh
-git clone https://github.com/smasher421/retrovault.git
+git clone https://github.com/calin-andrei-rotaru/retrovault.git
 cd retrovault
 npm ci
 ```
@@ -116,7 +116,7 @@ The **[developer guide](docs/development.md)** contains the complete setup, envi
 
 ## Help shape the vault
 
-Found a bug or have a feature idea? [Open an issue](https://github.com/smasher421/retrovault/issues/new/choose). For catalog or artwork problems, include the exact game title, release year, and platform so different editions can be distinguished. See [CONTRIBUTING.md](CONTRIBUTING.md) for useful report details and contribution guidance.
+Found a bug or have a feature idea? [Open an issue](https://github.com/calin-andrei-rotaru/retrovault/issues/new/choose). For catalog or artwork problems, include the exact game title, release year, and platform so different editions can be distinguished. See [CONTRIBUTING.md](CONTRIBUTING.md) for useful report details and contribution guidance.
 
 ## Credits
 

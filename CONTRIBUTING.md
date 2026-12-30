@@ -1,6 +1,6 @@
 # Contributing to RetroVault
 
-Bug reports, game-data corrections, documentation improvements, and feature ideas are welcome through [GitHub Issues](https://github.com/smasher421/retrovault/issues/new/choose).
+Bug reports, game-data corrections, documentation improvements, and feature ideas are welcome through [GitHub Issues](https://github.com/calin-andrei-rotaru/retrovault/issues/new/choose).
 
 ## Report a bug
 
